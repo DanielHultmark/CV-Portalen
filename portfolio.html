@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Bitcount">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        
+        <div class="mainMenu">
+            <div class="topTitle">
+            <h1>Daniel Hultmark</h1>
+        </div>
+            <div class="links">
+                <nav >
+                    <a href="index.html">Home</a>
+                    <a href="cv.html">CV</a>
+                    <a href="about.html">About</a>
+                    <a href="portfolio.html" class="active">Portfolio</a>                     
+                </nav>  
+            </div>      
+        </div>
+    </header>
+    
+    <main class="p-main">
+        <nav>
+        <div class="gitrepo">
+            
+                <div class="bankapp">                
+                    <a href="https://github.com/DanielHultmark/BankAppGrupp7"><img src="images/bank.png" alt="bank"></a>
+                    <a href="#bank-modal" class="open-modal">A larger school projekt with a group of classmates, a basic banking app</a>               
+                </div>  
+                <div class="hangagubbe">                 
+                    <a href="https://github.com/DanielHultmark/HangaGubbe"><img src="images/hg.png" alt="hg"></a>
+                    <a href="#hanga-modal" class="open-modal">A basic schoolprojekt as the classic game Hangman</a>               
+                </div>  
+            
+                <div class="panik">
+                    <a href="https://github.com/DanielHultmark/panik-app"><img src="images/panik.png" alt="panik"></a>
+                    <a href="#panik-modal" class="open-modal">My first Hackathon entry with a parking-app to help you understand the parking rules</a>
+                </div>
+                <div class="restrepo">
+                    <a href="https://github.com/DanielHultmark/RestApi"><img src="images/rest.png" alt="rest"></a>
+                    <a href="#rest-modal" class="open-modal">My latest Hackathon entry, a app to filter data using AI</a>
+                </div>                
+                        
+        </div>
+        </nav>
+    </main>
+
+<footer class="fotnot">
+        <div class="fotlink">
+            <a href="https://github.com/DanielHultmark">GitHub</a>
+            <a href="https://www.linkedin.com/in/daniel-hultmark-666b7113a/">Linked In</a>
+        </div>
+        <div>
+            <h3 id="secret-footer">&copy; 2026 Daniel Hultmark</h3>
+            <h3>Epost: daniel.hultmark@outlook.com</h3>     
+        </div>
+    </footer>
+
+    <div id="easter-modal" class="modal">
+        <div class="modal-content">
+            <span id="close-modal">&times;</span>
+            <h2>🎉 Du hittade påskägget!</h2>
+            <p>Du är officiellt 1337 😎</p>
+        </div>
+    </div>
+<nav>
+    <div id="bank-modal" class="modal">
+    <div class="modal-content">
+        <a href="#" class="close">&times;</a>
+        <h2>BankApp</h2>
+        <p>As a larger school project we built a working bank app to keep accounts with diffrent currencies and with a login in as custommer and admin.</p>
+        <a href="https://github.com/DanielHultmark/BankAppGrupp7" target="_blank">Go to GitHub</a>
+    </div>
+    </div>
+
+    <div id="hanga-modal" class="modal">
+    <div class="modal-content">
+        <a href="#" class="close">&times;</a>
+        <h2>Hänga Gubbe</h2>
+        <p>I built a app to play the classic game of hang man as a school project.</p>
+        <a href="https://github.com/DanielHultmark/HangaGubbe" target="_blank">Go to GitHub</a>
+    </div>
+    </div>
+
+    <div id="panik-modal" class="modal">
+    <div class="modal-content">
+        <a href="#" class="close">&times;</a>
+        <h2>P-anik</h2>
+        <p>We built a app to help people with parking rules on the streets. With the help of location and searching.</p>
+        <a href="https://github.com/DanielHultmark/panik-app" target="_blank">Go to GitHub</a>
+    </div>
+    </div>
+
+    <div id="rest-modal" class="modal">
+    <div class="modal-content">
+        <a href="#" class="close">&times;</a>
+        <h2>Restrepo</h2>
+        <p>We bult a LLM to help with sorting data from documents using AI. With a worikng interface to upload files and then run them through cleaning.</p>
+        <a href="https://github.com/DanielHultmark/RestApi" target="_blank">Go to GitHub</a>
+    </div>
+</div>
+</nav>
+    
+</body>
+</html>
